@@ -1,6 +1,6 @@
 # ONLYOFFICE Personal Opener
 
-## 目前bug: 总是出现未保存修改提示
+## 目前bug: 总是出现未保存修改提示，预期之外的提示发现某种可恢复副本
 
 把 ONLYOFFICE Personal 的 WebAssembly 版编辑器包装成 Windows 本地“打开方式”：双击 `.docx` / `.xlsx` / `.pptx`，在浏览器里编辑，保存回原文件。
 
