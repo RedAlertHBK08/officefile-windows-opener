@@ -1,0 +1,34 @@
+{
+  "说明": [
+    "签名配置模板：复制本文件为 签名信息.json 后使用（签名信息.json 已被 .gitignore 忽略，只在本机使用）。",
+    "本项目的目标是复用 PDF.js 阅读器已经创建的本地自签名证书（CN=RedAlertHBK08），因此优先按“指纹”精确匹配，保证两个项目用的是同一张证书、同一个发布者。",
+    "流程：tools\\sign-local.ps1 先给 dist 下的 exe 签名，再调用 ISCC 重新打包；Inno Setup 通过 .iss 里的 SignTool 自动给安装包和卸载程序（unins000.exe）签名。",
+    "如果证书不存在，请先运行 pdfjs-windows-opener\\tools\\sign-local.ps1 创建并导入证书；本脚本不会另建一张不同的证书。",
+    "自签名证书只在导入过信任的电脑上显示为有效；分发到别人的电脑仍会显示“未知发布者”。"
+  ],
+  "证书": {
+    "说明": "指纹来自 PDF.js 阅读器使用的证书；找不到指纹时才回退到按主题匹配。",
+    "主题": "CN=RedAlertHBK08",
+    "指纹": "E68019BFE9A6C21071FDA45B650AE4FF119E6F59",
+    "哈希算法": "SHA256"
+  },
+  "签名": {
+    "说明": "签名文件相对于仓库根目录；Inno Setup 的安装包和卸载程序由 .iss 的 SignTool 自动签，不需要在这里列出。",
+    "哈希算法": "SHA256",
+    "签名文件": [
+      "dist\\OnlyOfficePersonalOpener.exe",
+      "dist-slim\\OnlyOfficePersonalOpener.exe"
+    ],
+    "签名安装包": true,
+    "安装包通配符": "installer\\Output\\officefile-Setup-*.exe"
+  },
+  "InnoSetup": {
+    "说明": "构建 Slim 安装包时的 ISCC 参数；构建全量安装包时把“附加参数”清空即可。",
+    "ISCC路径": "D:\\Inno Setup 7\\ISCC.exe",
+    "工程文件": "installer\\OnlyOfficePersonalOpener.iss",
+    "附加参数": [
+      "/DWebRoot=..\\web-slim",
+      "/DBuildSuffix=-Slim"
+    ]
+  }
+}

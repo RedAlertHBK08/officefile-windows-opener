@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ONLYOFFICE Personal 文档编辑器</title>
+  <link id="favicon" rel="icon" type="image/svg+xml" href="/icons/docx.svg">
+  <link rel="stylesheet" href="/app.css">
+</head>
+<body>
+  <iframe id="editor" title="ONLYOFFICE 编辑器"></iframe>
+
+  <div id="loading" class="overlay show">
+    <div class="loading-card">
+      <div class="spinner"></div>
+      <div class="loading-title">正在加载编辑器…</div>
+      <div class="loading-sub" id="loadingSub">首次加载需要初始化 WASM 和字体，请稍候</div>
+    </div>
+  </div>
+
+  <div id="fatal" class="overlay">
+    <div class="fatal-card">
+      <div class="fatal-title">无法打开文档</div>
+      <div class="fatal-message" id="fatalMessage"></div>
+      <button id="fatalRetry" type="button">重试</button>
+    </div>
+  </div>
+
+  <div id="recoveryBanner" class="banner">
+    <span id="recoveryText">发现恢复副本</span>
+    <button id="recoveryRestore" type="button">恢复</button>
+    <button id="recoveryDiscard" type="button" class="ghost">丢弃</button>
+  </div>
+
+  <div id="bar">
+    <img id="fileIcon" class="file-icon" src="/icons/docx.svg" alt="DOCX" width="18" height="18">
+    <span id="fileName" class="name">文档</span>
+    <span id="saveState" class="state">加载中</span>
+    <button id="saveButton" type="button" disabled>保存</button>
+  </div>
+
+  <div id="toast" class="toast"></div>
+
+  <script src="/app.js?v=2"></script>
+</body>
+</html>

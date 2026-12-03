@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="PPTX">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#D2691E"/>
+      <stop offset="1" stop-color="#8A3D05"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#bg)"/>
+  <path d="M15 12.5a2 2 0 0 1 2-2h22.5l9.5 9.5v31a2 2 0 0 1-2 2H17a2 2 0 0 1-2-2z" fill="#fff"/>
+  <path d="M39.5 10.5v7.5a2 2 0 0 0 2 2H49z" fill="#D8DEEA"/>
+  <g fill="#B45309">
+    <rect x="21" y="20" width="21" height="15" rx="1.8" fill="none" stroke="#B45309" stroke-width="2.4"/>
+    <rect x="24.6" y="23.5" width="10" height="2.2" rx="1.1"/>
+    <rect x="24.6" y="28" width="6.5" height="2.2" rx="1.1"/>
+    <path d="M31.5 35v4M26.8 39.6h9.4" fill="none" stroke="#B45309" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+</svg>

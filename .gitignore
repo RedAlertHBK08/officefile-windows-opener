@@ -1,0 +1,35 @@
+# 构建产物（可由 build.ps1 / build-slim.ps1 / get-assets.ps1 重新生成）
+/dist/
+/dist-slim/
+/installer/Output/
+/state/
+/data/
+/.cache/
+/web-slim/
+/web/editor/*/vendor/
+
+# 测试/运行产物
+/spike/out/
+/spike/recovery/
+/spike/shots/
+/spike/samples/
+/spike/.edge-profile/
+/spike/*.log
+/spike/*.err
+/spike/*.out
+/spike/report.json
+/installer/*.log
+/installer/*.err
+
+# 签名文件（只在本机使用，不要提交）
+*.pfx
+*.cer
+签名信息.json
+
+# 系统/IDE 杂项
+.vs/
+*.user
+*.suo
+Thumbs.db
+desktop.ini
+*.tmp

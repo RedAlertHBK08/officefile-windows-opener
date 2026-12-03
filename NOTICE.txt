@@ -1,0 +1,25 @@
+ONLYOFFICE Personal Opener
+==========================
+
+This project is a local Windows opener/save bridge for the WebAssembly build of
+ONLYOFFICE Personal. It is not an official ONLYOFFICE product.
+
+Editor engine:
+  fernfei/OnlyofficePersonal
+  https://github.com/fernfei/OnlyofficePersonal
+  Version: 9.3.0.133 (commit 75831580)
+  License: GNU Affero General Public License v3.0 (see LICENSE.txt)
+
+The bundled editor resources include ONLYOFFICE web-apps, sdkjs and x2t.wasm,
+which are distributed under AGPL-3.0. The bundled fonts are included in the
+upstream build; their licenses are the responsibility of the upstream project.
+Do not redistribute this installer with the bundled fonts unless you have
+verified the font licenses for your distribution.
+
+This opener only adds:
+  - a local HTTP server bound to 127.0.0.1;
+  - a signed, session-scoped document route;
+  - atomic save, backup and recovery handling;
+  - Windows "Open with" registration.
+
+No document content is sent to any remote service by this project.
