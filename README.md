@@ -1,5 +1,7 @@
 # ONLYOFFICE Personal Opener
 
+## 目前bug: 总是出现未保存修改提示
+
 把 ONLYOFFICE Personal 的 WebAssembly 版编辑器包装成 Windows 本地“打开方式”：双击 `.docx` / `.xlsx` / `.pptx`，在浏览器里编辑，保存回原文件。
 
 - 单个 exe + 本地静态资源；运行时不需要 WSL、Docker、Node.js、Python 或管理员权限。
